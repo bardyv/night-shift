@@ -1,10 +1,10 @@
-# VR Gun Range
+# Night Shift
 
-**[Download VR Gun Range.exe](https://github.com/bardyv/vr-gun-range/releases/latest/download/VR.Gun.Range.exe)**
+**[Download Night Shift.exe](https://github.com/bardyv/night-shift/releases/latest/download/Night.Shift.exe)**
 
 The other files are pieces of the game; the exe fetches them by itself.
 
-VR GUN RANGE
+NIGHT SHIFT
 
 What you need
 - A Windows gaming PC. The game runs on the PC, not on the headset by itself.
@@ -12,7 +12,7 @@ What you need
 - No headset? PLAY ON THIS SCREEN uses mouse and keyboard.
 
 Installing
-- Start "VR Gun Range.exe", press INSTALL and wait. Afterwards there is a shortcut on your desktop.
+- Start "Night Shift.exe", press INSTALL and wait. Afterwards there is a shortcut on your desktop.
 - Windows may say "Windows protected your PC", because the maker of a small home-made game isn't known to Microsoft.
   If you got the file straight from the friend who made it: More info, then Run anyway.
 - It looks for a newer version each time you start it and only downloads what changed.
