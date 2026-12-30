@@ -1,0 +1,91 @@
+Models used in this project. All the models are licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+If you share or publish the game, keep these credits with it.
+
+"M4A1" by Firewarden3D
+https://sketchfab.com/3d-models/m4a1-40d8ef818c7549a896371cbb1f64fec6
+
+"G19 Pistol, Game Ready, Free version" by Rotuma
+https://sketchfab.com/3d-models/g19-pistol-game-ready-free-version-e3412d9803f04bdaa97ad9b68ed665d7
+
+"Hand With Gloves" by JUST
+https://sketchfab.com/3d-models/hand-with-gloves-5a6a434b8ec943ffacc581358781eecb
+
+"furnished house" by Katydid
+https://sketchfab.com/3d-models/furnished-house-3eeb346d0a2849859130da2d1e7ff721
+Changes made: stray pieces removed, thinned out, walls, trim, glass, plants and fittings given materials, railings rebuilt, 15 doors made to open,
+yard and street added.
+
+"Channel House | New Jersey Waterfront Home" by Cody Churchwell (SeedOfLilith)
+https://sketchfab.com/3d-models/channel-house-new-jersey-waterfront-home-9996efe435154034b64757578543c8af
+Its author credits Mint and Poly Haven for furniture and materials, and the cars "Luxury SUV", "Muscle Coupe" and "Hot Hatchback" to vinish.dev (CC BY 4.0).
+Changes made: simplified copies for distance, four doors made to open, most lamps switched off.
+
+"Quad Night Vision Goggle" by VassKacsoHunor
+https://sketchfab.com/3d-models/quad-night-vision-goggle-632dac677c02447abf205f503c50613e
+Changes made: rescaled.
+
+"[Horror game] Flashlight [Download Game-ready]" by Wenedi
+https://sketchfab.com/3d-models/horror-game-flashlight-download-game-ready-a8def4fb92ee4b3383726d053ff0f0e1
+Changes made: rescaled.
+
+"EoTech EXPS3-0 holographic weapon sight (lowpoly)" by valterjherson1
+https://sketchfab.com/3d-models/eotech-exps3-0-holographic-weapon-sight-lowpoly-45e4fcdfb1b34756ab9e866564a12f66
+Changes made: glass removed, rescaled, textures compressed.
+
+"Sig Sauer Romeo3 Reflex Sight" by eNse7en
+https://sketchfab.com/3d-models/sig-sauer-romeo3-reflex-sight-a099c1db8ceb457aa5d1a44e967cb941
+Changes made: glass removed, recoloured black, rescaled, textures compressed.
+
+"Fighting Ka-Bar knifes" by vitvitskyi
+https://sketchfab.com/3d-models/fighting-ka-bar-knifes-b3c3a8c7c28349268f6631567cf01d8a
+Changes made: one of the three knives used, straightened, rescaled, made a little slimmer.
+
+"Kitchen Knife Set - Asset Pack" by Falxxx
+https://sketchfab.com/3d-models/kitchen-knife-set-asset-pack-c55d34d4f1974b16a8a8cb6cd4ee49f3
+Changes made: the six knives separated, rescaled, handles made thicker.
+
+Changes made to the guns and glove: iron sights cut out as separate parts, separated and re-centred moving parts, straightened and rescaled, re-rigged the glove to 16 joints,
+removed the sleeve, mirrored it for the left hand, and compressed the textures.
+
+Gunshot recordings: "The Free Firearm Sound Library" by Ben Jaszczak, Brian Nelson, Kevin Heras and Matthew Nanney (Still North Media)
+https://opengameart.org/content/the-free-firearm-sound-library
+Public domain (CC0 1.0), so credit is a courtesy. Mixed with generated low end and echo by Tools/make_gunshots.py.
+
+Low boom under the gunshots: "Modern Military Weapons Sound Pack" by hamsunqiu, from Freesound recordings by qubodup, synth2, Nox_Sound and
+serøutōnin--deprivəd
+https://hamsunqiu.itch.io/modern-military-weapons-sound-pack-38-wav-cc0
+Public domain (CC0 1.0). Mixed in by Tools/make_gunshots.py.
+
+Magazine, bolt and click sounds: "Handgun Reload Sound Effect" by zer0_sol and "Gun reload sounds" by SpringySpringo
+https://opengameart.org/content/handgun-reload-sound-effect
+https://opengameart.org/content/gun-reload-sounds
+Both listed as public domain (CC0 1.0). Cut into separate sounds and filtered by Tools/make_handling.py.
+
+Creaks and knocks: "Horror Sound Effects Library" by Little Robot Sound Factory (www.littlerobotsoundfactory.com)
+https://opengameart.org/content/horror-sound-effects-library
+Licensed CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). This credit is required. Slowed down and muffled while playing.
+
+Night background and footsteps, all listed as public domain (CC0 1.0):
+"Abandoned passages horror ambience loop" by congusbongus, "Loopable dungeon ambience" by JaggedStone,
+"Wind" (https://opengameart.org/content/wind) and "Different steps on wood, stone, leaves, gravel and mud"
+(https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud), from opengameart.org.
+
+Footsteps on wood, carpet, concrete, grass and snow: "Impact Sounds" by Kenney (https://kenney.nl/assets/impact-sounds). Public domain (CC0 1.0), so credit is a courtesy.
+Mixed to one channel and levelled by Tools/make_steps.py.
+
+Street trees, bushes, power pole, hydrant and bin, and the basement shelves, boxes, tool chest, ladder, broom, suitcase, fuse box and light:
+models by Poly Haven (https://polyhaven.com). Public domain (CC0 1.0), so credit is a courtesy. Simplified, leaves redone as flat cards.
+
+The cabin and its forest: fir, dead trunk, stump, boulder, mossy rocks, fern, dry branches, barrel stove, axe, lantern, bed frame, rocking chair, picnic table, fire pit,
+painted cabinet and chair, electric stove, candle holders, sofa and table, and the snow, soil, log, bark, plank, floor and roof surfaces: Poly Haven (https://polyhaven.com),
+public domain (CC0 1.0). Simplified; the firs rebuilt from the scan.
+
+Screams, groans and roars, from opengameart.org, all listed as public domain (CC0 1.0): "Male Grunt/Yelling sounds" by HaelDB
+(https://opengameart.org/content/male-gruntyelling-sounds, also offered under OGA-BY 3.0), "Zombies Sound Pack", "Monster Sound Effects Pack",
+"80 CC0 creature SFX" and "Hurt Sound Effects". Cut and levelled by Tools/Night/creature_sounds.py.
+
+Not CC BY:
+The people and monsters are sculpted by Tools/Bodies on the skeleton and movements of Epic Games' Unreal Engine mannequin. Those may be used and shared only as part of an Unreal Engine project or game.
+The daytime sky comes with Unreal Engine. The lettering is Special Elite, by Brian J. Bonislawsky
+(Astigmatic), under the Apache License 2.0: https://fonts.google.com/specimen/Special+Elite, licence in Content/Fonts/SpecialElite-LICENSE.txt.
+Heads, masks and skulls are sculpted by Tools/Night/heads.cpp. Door-breaking sounds are made by Tools/make_door_sounds.py. Some enemy voices, breaking glass and menu sounds are generated by Tools/make_foe_sounds.cpp.
