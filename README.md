@@ -17,6 +17,10 @@ Installing
   If you got the file straight from the friend who made it: More info, then Run anyway.
 - It looks for a newer version each time you start it and only downloads what changed.
 
+Going to sleep
+- A break-in begins with an evening at home. When the small jobs on your wrist are done, go to a bed upstairs, put a hand on it and squeeze the grip.
+  Without a headset: look at the bed and press E.
+
 If it runs badly
 - In the garage, open the settings screen on the right and turn QUALITY down, and SHARPNESS AT THE EDGES too.
 
